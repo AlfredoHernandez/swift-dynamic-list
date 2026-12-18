@@ -64,7 +64,7 @@ struct ScrollToTopButton<Content: View>: View {
 private extension View {
 	@ViewBuilder
 	func onAwayFromTopChange(_ action: @escaping (Bool) -> Void) -> some View {
-		if #available(iOS 18, macOS 15, tvOS 18, watchOS 11, *) {
+		if #available(iOS 18, macOS 15, tvOS 18, watchOS 11, visionOS 2, *) {
 			onScrollGeometryChange(for: Bool.self) { geometry in
 				ListScrollOffset(offsetY: geometry.contentOffset.y, topInset: geometry.contentInsets.top).isAwayFromTop
 			} action: { _, isAwayFromTop in
