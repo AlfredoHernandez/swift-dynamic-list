@@ -29,4 +29,5 @@ Run the commands from the repo root.
 - Format: `base="$(git merge-base main HEAD)" && { git diff --name-only -z --diff-filter=d "$base" -- '*.swift'; git ls-files -z --others --exclude-standard -- '*.swift'; } | xargs -0 ../../scripts/swift-format.sh`
   - It uses Atelier's script, so it works only when the repo is in Atelier's `repositories/`.
 - Tickets: none
-- CI: github-actions
+- CI: none
+  - The GitHub workflow is not used. Run the build and the tests locally before each merge.
