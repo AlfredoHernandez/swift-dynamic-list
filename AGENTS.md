@@ -12,6 +12,7 @@ Swift package that builds SwiftUI lists, simple or with sections, with loading, 
 - `Sources/DynamicList/Public/`: the API that apps use: builders, configuration, search and default views.
 - `Sources/DynamicList/Private/UI/`: the list views and their view models. `Shared/UnifiedDynamicListContent.swift` draws both kinds of list.
 - `Sources/DynamicList/Private/Presentation/`: the presenter and its texts, in `en` (default), `es-MX`, `fr` and `pt`.
+- `Sources/DynamicList/Examples/`: example lists with previews. They are compiled into the library.
 - `Sources/DynamicList/Documentation/`: guides. They are not part of the build.
 - `Tests/DynamicListTests/`: Swift Testing tests.
 
@@ -20,8 +21,9 @@ Swift package that builds SwiftUI lists, simple or with sections, with loading, 
 Run the commands from the repo root.
 
 - Platform: ios
-- Build: `swift build`
+- Build: `xcodebuild build -scheme swift-dynamic-list -destination "generic/platform=iOS"`
 - Fast tests: `swift test`
+  - It builds only for macOS, so it does not compile the code inside `#if os(iOS)`. The build command does.
 - Slow tests: none
 - Skip tests for: `README.md`, `AGENTS.md`, `Sources/DynamicList/Documentation/**`
 - Format: `base="$(git merge-base main HEAD)" && { git diff --name-only -z --diff-filter=d "$base" -- '*.swift'; git ls-files -z --others --exclude-standard -- '*.swift'; } | xargs -0 ../../scripts/swift-format.sh`
