@@ -7,9 +7,11 @@ import SwiftUI
 /// A reusable component that provides scroll-to-top functionality for lists.
 ///
 /// This component combines ScrollViewReader with a floating action button that appears
-/// when there are enough items in a list and allows users to quickly navigate to the top
-/// with a smooth animation.
+/// when there are enough items in a list and it is scrolled away from its top, and allows
+/// users to quickly navigate to the top with a smooth animation.
 struct ScrollToTopButton<Content: View>: View {
+	@State private var isAwayFromTop = false
+
 	private let itemCount: Int
 	private let scrollTarget: String
 	private let minimumItemsToShow: Int
@@ -32,6 +34,7 @@ struct ScrollToTopButton<Content: View>: View {
 		ScrollViewReader { proxy in
 			ZStack(alignment: .bottomTrailing) {
 				content
+					.onAwayFromTopChange { isAwayFromTop = $0 }
 
 				if shouldShowButton {
 					Button(action: {
@@ -54,7 +57,23 @@ struct ScrollToTopButton<Content: View>: View {
 	}
 
 	private var shouldShowButton: Bool {
-		itemCount > minimumItemsToShow
+		isAwayFromTop && itemCount > minimumItemsToShow
+	}
+}
+
+private extension View {
+	@ViewBuilder
+	func onAwayFromTopChange(_ action: @escaping (Bool) -> Void) -> some View {
+		if #available(iOS 18, macOS 15, tvOS 18, watchOS 11, *) {
+			onScrollGeometryChange(for: Bool.self) { geometry in
+				ListScrollOffset(offsetY: geometry.contentOffset.y, topInset: geometry.contentInsets.top).isAwayFromTop
+			} action: { _, isAwayFromTop in
+				action(isAwayFromTop)
+			}
+		} else {
+			// Older systems do not report the scroll position, so the button stays visible there.
+			onAppear { action(true) }
+		}
 	}
 }
 
