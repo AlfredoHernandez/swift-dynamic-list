@@ -4,11 +4,6 @@
 
 import SwiftUI
 
-/// A reusable component that provides scroll-to-top functionality for lists.
-///
-/// This component combines ScrollViewReader with a floating action button that appears
-/// when there are enough items in a list and it is scrolled away from its top, and allows
-/// users to quickly navigate to the top with a smooth animation.
 struct ScrollToTopButton<Content: View>: View {
 	@State private var isAwayFromTop = false
 
