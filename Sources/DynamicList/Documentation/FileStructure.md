@@ -217,15 +217,19 @@ Support for multiple languages.
 ```
 Presentation/
 ├── DynamicListPresenter.swift         # Presenter for localization
+├── de.lproj/                          # German resources
 ├── en.lproj/                          # English resources
 ├── es-MX.lproj/                       # Mexican Spanish resources
 ├── fr.lproj/                          # French resources
-└── pt.lproj/                          # Portuguese resources
+├── it.lproj/                          # Italian resources
+├── ja.lproj/                          # Japanese resources
+├── pt.lproj/                          # Portuguese resources
+└── zh-Hans.lproj/                     # Simplified Chinese resources
 ```
 
 **Features:**
 - Complete package localization
-- Support for 4 main languages
+- Support for 8 languages
 - Localized texts for errors and UI
 - Easy extension to new languages
 
