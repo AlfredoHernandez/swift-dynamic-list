@@ -1,30 +1,15 @@
-/* DynamicList Localization - Chinese (Simplified) */
-
-/* Loading States */
 "loading_content" = "正在加载...";
 "loading" = "正在加载...";
-
-/* Error Messages */
 "network_error" = "网络连接失败。请检查您的互联网连接。";
-
-/* Error Actions */
 "retry" = "重试";
-
-/* Navigation */
 "profile" = "个人资料";
 "detail" = "详情";
 "user_detail" = "用户详情";
 "product_detail" = "商品详情";
 "error" = "错误";
-
-/* Content Labels */
 "item_id" = "ID";
 "id_label" = "ID：";
 "details" = "详情";
-
-/* Search */
 "search_prompt" = "搜索...";
-
-/* Default Views */
 "item_detail" = "项目详情";
 "error_loading_data" = "加载数据时出错";
