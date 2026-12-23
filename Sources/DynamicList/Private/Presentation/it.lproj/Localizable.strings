@@ -1,0 +1,30 @@
+/* DynamicList Localization - Italian */
+
+/* Loading States */
+"loading_content" = "Caricamento...";
+"loading" = "Caricamento...";
+
+/* Error Messages */
+"network_error" = "Connessione di rete non riuscita. Controlla la tua connessione a Internet.";
+
+/* Error Actions */
+"retry" = "Riprova";
+
+/* Navigation */
+"profile" = "Profilo";
+"detail" = "Dettaglio";
+"user_detail" = "Dettaglio utente";
+"product_detail" = "Dettaglio prodotto";
+"error" = "Errore";
+
+/* Content Labels */
+"item_id" = "ID";
+"id_label" = "ID: ";
+"details" = "Dettagli";
+
+/* Search */
+"search_prompt" = "Cerca...";
+
+/* Default Views */
+"item_detail" = "Dettaglio elemento";
+"error_loading_data" = "Errore durante il caricamento dei dati";

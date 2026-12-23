@@ -6,8 +6,12 @@
 
 - 🇺🇸 **English (en)** - Default language
 - 🇲🇽 **Spanish - Mexico (es-MX)** - Mexican Spanish
+- 🇩🇪 **German (de)** - German
 - 🇫🇷 **French (fr)** - French
+- 🇮🇹 **Italian (it)** - Italian
+- 🇯🇵 **Japanese (ja)** - Japanese
 - 🇧🇷 **Portuguese (pt)** - Portuguese
+- 🇨🇳 **Chinese, Simplified (zh-Hans)** - Simplified Chinese
 
 ## 🏗️ Architecture
 
