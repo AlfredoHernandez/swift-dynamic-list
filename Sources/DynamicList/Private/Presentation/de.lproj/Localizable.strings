@@ -1,0 +1,15 @@
+"loading_content" = "Wird geladen...";
+"loading" = "Wird geladen...";
+"network_error" = "Netzwerkverbindung fehlgeschlagen. Bitte überprüfe deine Internetverbindung.";
+"retry" = "Erneut versuchen";
+"profile" = "Profil";
+"detail" = "Detail";
+"user_detail" = "Benutzerdetails";
+"product_detail" = "Produktdetails";
+"error" = "Fehler";
+"item_id" = "ID";
+"id_label" = "ID: ";
+"details" = "Details";
+"search_prompt" = "Suchen...";
+"item_detail" = "Elementdetails";
+"error_loading_data" = "Fehler beim Laden der Daten";

@@ -230,7 +230,7 @@ struct User: Identifiable, Hashable, Searchable {
 
 ## 🌍 Localization
 
-Supports English, Spanish, French, and Portuguese with automatic localization.
+Supports English, Spanish, German, French, Italian, Japanese, Portuguese, and Simplified Chinese with automatic localization.
 
 ## 📚 Documentation
 

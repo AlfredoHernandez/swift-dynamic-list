@@ -1,0 +1,15 @@
+"loading_content" = "Caricamento...";
+"loading" = "Caricamento...";
+"network_error" = "Connessione di rete non riuscita. Controlla la tua connessione a Internet.";
+"retry" = "Riprova";
+"profile" = "Profilo";
+"detail" = "Dettaglio";
+"user_detail" = "Dettaglio utente";
+"product_detail" = "Dettaglio prodotto";
+"error" = "Errore";
+"item_id" = "ID";
+"id_label" = "ID: ";
+"details" = "Dettagli";
+"search_prompt" = "Cerca...";
+"item_detail" = "Dettaglio elemento";
+"error_loading_data" = "Errore durante il caricamento dei dati";

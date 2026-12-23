@@ -6,8 +6,12 @@
 
 - 🇺🇸 **English (en)** - Default language
 - 🇲🇽 **Spanish - Mexico (es-MX)** - Mexican Spanish
+- 🇩🇪 **German (de)** - German
 - 🇫🇷 **French (fr)** - French
+- 🇮🇹 **Italian (it)** - Italian
+- 🇯🇵 **Japanese (ja)** - Japanese
 - 🇧🇷 **Portuguese (pt)** - Portuguese
+- 🇨🇳 **Chinese, Simplified (zh-Hans)** - Simplified Chinese
 
 ## 🏗️ Architecture
 
@@ -59,25 +63,29 @@ public final class DynamicListPresenter {
 
 ```
 Sources/DynamicList/
-├── Core Components/
-│   ├── DynamicListContent.swift
-│   ├── DynamicListViewModel.swift
-│   ├── DynamicListBuilder.swift
-│   ├── ViewState.swift
-│   └── DefaultErrorView.swift
-├── Presentation/
-│   ├── DynamicListPresenter.swift
-│   ├── en.lproj/
-│   │   └── Localizable.strings
-│   ├── es-MX.lproj/
-│   │   └── Localizable.strings
-│   ├── fr.lproj/
-│   │   └── Localizable.strings
-│   └── pt.lproj/
-│       └── Localizable.strings
+├── Public/
+├── Private/
+│   ├── Presentation/
+│   │   ├── DynamicListPresenter.swift
+│   │   ├── de.lproj/
+│   │   │   └── Localizable.strings
+│   │   ├── en.lproj/
+│   │   │   └── Localizable.strings
+│   │   ├── es-MX.lproj/
+│   │   │   └── Localizable.strings
+│   │   ├── fr.lproj/
+│   │   │   └── Localizable.strings
+│   │   ├── it.lproj/
+│   │   │   └── Localizable.strings
+│   │   ├── ja.lproj/
+│   │   │   └── Localizable.strings
+│   │   ├── pt.lproj/
+│   │   │   └── Localizable.strings
+│   │   └── zh-Hans.lproj/
+│   │       └── Localizable.strings
+│   └── UI/
 ├── Examples/
-├── Documentation/
-└── PreviewSupport/
+└── Documentation/
 ```
 
 ## 🚀 Basic Usage
@@ -290,20 +298,20 @@ To add support for a new language:
 
 1. **Create the language folder:**
    ```bash
-   mkdir -p Sources/DynamicList/Presentation/it.lproj
+   mkdir -p Sources/DynamicList/Private/Presentation/nl.lproj
    ```
 
-2. **Create the strings file:**
+2. **Create `Localizable.strings` in it, with every key that `en.lproj` has:**
    ```strings
-   /* DynamicList Localization - Italian */
-   
-   "loading_content" = "Caricamento...";
-   "network_error" = "Errore di connessione di rete. Verifica la tua connessione internet.";
-   "retry" = "Riprova";
-   "profile" = "Profilo";
+   "loading_content" = "Laden...";
+   "network_error" = "Netwerkverbinding mislukt. Controleer je internetverbinding.";
+   "retry" = "Opnieuw proberen";
+   "profile" = "Profiel";
    ```
 
-3. **Add new strings to the presenter:**
+3. **Add the language to the list in `LocalizationTests.swift`.** The test fails if a key is missing.
+
+4. **Add new strings to the presenter:**
    ```swift
    public static let newString = NSLocalizedString(
        "new_string",

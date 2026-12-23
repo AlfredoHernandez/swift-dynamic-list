@@ -11,7 +11,7 @@ Swift package that builds SwiftUI lists, simple or with sections, with loading, 
 
 - `Sources/DynamicList/Public/`: the API that apps use: builders, configuration, search and default views.
 - `Sources/DynamicList/Private/UI/`: the list views and their view models. `Shared/UnifiedDynamicListContent.swift` draws both kinds of list.
-- `Sources/DynamicList/Private/Presentation/`: the presenter and its texts, in `en` (default), `es-MX`, `fr` and `pt`.
+- `Sources/DynamicList/Private/Presentation/`: the presenter and its texts, in `en` (default), `es-MX`, `de`, `fr`, `it`, `ja`, `pt` and `zh-Hans`.
 - `Sources/DynamicList/Examples/`: example lists with previews. They are compiled into the library.
 - `Sources/DynamicList/Documentation/`: guides. They are not part of the build.
 - `Tests/DynamicListTests/`: Swift Testing tests.
